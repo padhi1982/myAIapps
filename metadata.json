@@ -1,0 +1,7 @@
+{
+  "name": "Bread — AI-Powered Banking for Gen Z",
+  "description": "A local-first, AI-personalized digital banking experience that makes money management feel like Spotify + ChatGPT + Instagram for Gen Z users.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
